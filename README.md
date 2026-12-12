@@ -1,5 +1,7 @@
 # UnturnedVR - Mod
 
+[![Listed on UnflatVR](https://img.shields.io/badge/Listed%20on-UnflatVR-6f42c1)](https://unflatvr.com/game/pcvr/unturnedvr-goldenheartbell/)
+
 A free PC VR mod for Unturned.
 
 Play Unturned in your headset with tracked hands, guns you aim with your arms and holsters on your body. The game runs on your PC through SteamVR and is drawn in 3D for each eye, so you can really stand and feel the Unturned world around you. Please note this is a fan-made mod for a game that was never built for VR.
